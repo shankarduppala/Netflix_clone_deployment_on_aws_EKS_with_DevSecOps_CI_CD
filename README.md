@@ -1,0 +1,2 @@
+# Netflix_clone_deployment_on_aws_EKS_with_DevSecOps_CI_CD
+3rd_project
